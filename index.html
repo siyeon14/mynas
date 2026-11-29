@@ -1,0 +1,1505 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>황시연 | 서비스 기획 포트폴리오</title>
+<meta name="description" content="도메인 인프라 B2B/B2C 서비스 기획 2년 6개월. 예외가 많은 로직을 끝까지 설계하고, AI로 화면까지 직접 만들어 검증하는 서비스 기획자 황시연의 포트폴리오.">
+<meta name="author" content="황시연 (Siyeon Hwang)">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="황시연 | 서비스 기획 포트폴리오">
+<meta property="og:description" content="예외가 많은 로직을 끝까지 설계하고, AI로 화면까지 직접 만들어 검증합니다. 도메인 인프라 서비스 기획 · 2년 6개월.">
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ============================================================
+   황시연 · 서비스 기획 포트폴리오
+   Single-file / no dependencies except the Pretendard webfont
+   ============================================================ */
+
+:root{
+  --ink:#0b1220;
+  --ink-2:#16202f;
+  --slate-800:#1e293b;
+  --slate-700:#334155;
+  --slate-600:#475569;
+  --slate-500:#64748b;
+  --slate-400:#94a3b8;
+  --slate-300:#cbd5e1;
+  --line:#e6ecf2;
+  --line-2:#eef2f6;
+  --bg:#ffffff;
+  --bg-soft:#f7f9fb;
+  --bg-soft-2:#f2f6f9;
+  --emerald:#0f9b76;
+  --emerald-deep:#067a5d;
+  --emerald-ink:#065f46;
+  --emerald-soft:#ecfdf5;
+  --emerald-line:#c7efe1;
+  --amber:#b45309;
+  --amber-soft:#fffbeb;
+  --amber-line:#fde9c2;
+  --navy:#0b2b3f;
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow-sm:0 1px 2px rgba(11,18,32,.04), 0 1px 3px rgba(11,18,32,.05);
+  --shadow-md:0 10px 30px -12px rgba(11,18,32,.16), 0 2px 8px rgba(11,18,32,.04);
+  --shadow-lg:0 30px 60px -30px rgba(11,18,32,.22), 0 8px 24px -12px rgba(11,18,32,.08);
+  --maxw:1120px;
+  --font:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:88px}
+body{
+  margin:0; background:var(--bg); color:var(--ink-2);
+  font-family:var(--font); font-size:17px; line-height:1.7;
+  font-weight:400; letter-spacing:-0.01em;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img{max-width:100%; display:block}
+a{color:inherit; text-decoration:none}
+h1,h2,h3,h4{margin:0; line-height:1.28; letter-spacing:-0.035em; font-weight:700; color:var(--ink); word-break:keep-all}
+p{margin:0}
+ul,ol{margin:0; padding:0; list-style:none}
+strong{font-weight:650; color:var(--ink)}
+small{font-size:.82em}
+:focus-visible{outline:2px solid var(--emerald); outline-offset:3px; border-radius:4px}
+::selection{background:#c9f3e4; color:var(--emerald-ink)}
+
+.wrap{width:100%; max-width:var(--maxw); margin:0 auto; padding:0 28px}
+.skip{position:absolute; left:-9999px; top:0; background:var(--ink); color:#fff; padding:10px 16px; border-radius:0 0 8px 0; z-index:200}
+.skip:focus{left:0}
+
+/* ---------- header ---------- */
+.progress-track{position:fixed; top:0; left:0; right:0; height:2px; background:transparent; z-index:120}
+.progress-bar{display:block; height:100%; width:0%; background:linear-gradient(90deg, var(--emerald), #38bdf8); transition:width .12s linear}
+
+.site-header{
+  position:fixed; top:0; left:0; right:0; z-index:110;
+  background:rgba(255,255,255,.82);
+  backdrop-filter:saturate(180%) blur(14px);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease, box-shadow .3s ease;
+}
+.site-header.is-scrolled{border-bottom-color:var(--line); box-shadow:0 6px 24px -20px rgba(11,18,32,.4)}
+.header-inner{display:flex; align-items:center; gap:20px; height:68px}
+.brand{display:flex; align-items:center; gap:11px; flex:0 0 auto}
+.brand-mark{
+  width:34px; height:34px; border-radius:10px; display:grid; place-items:center;
+  background:linear-gradient(145deg, var(--emerald), #0b7f77);
+  color:#fff; font-size:12.5px; font-weight:800; letter-spacing:.02em;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35);
+}
+.brand-text{display:flex; flex-direction:column; line-height:1.15}
+.brand-text b{font-size:15.5px; font-weight:700; letter-spacing:-0.02em; color:var(--ink)}
+.brand-text span{font-size:10.5px; color:var(--slate-400); letter-spacing:.10em; text-transform:uppercase; font-weight:600}
+.nav{display:flex; align-items:center; gap:2px; margin-left:auto}
+.nav a{
+  position:relative; font-size:14px; font-weight:550; color:var(--slate-600);
+  padding:8px 12px; border-radius:8px; transition:color .18s ease, background .18s ease;
+}
+.nav a:hover{color:var(--ink); background:var(--bg-soft)}
+.nav a.is-active{color:var(--emerald-deep)}
+.nav a.is-active::after{
+  content:""; position:absolute; left:12px; right:12px; bottom:2px; height:2px;
+  border-radius:2px; background:var(--emerald);
+}
+.header-actions{display:flex; align-items:center; gap:8px; flex:0 0 auto; margin-left:8px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  font-family:inherit; font-size:14px; font-weight:600; letter-spacing:-0.01em;
+  padding:11px 18px; border-radius:10px; border:1px solid transparent;
+  cursor:pointer; transition:transform .16s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+  white-space:nowrap;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--ink); color:#fff; box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:#111c2e; box-shadow:0 8px 20px -10px rgba(11,18,32,.5)}
+.btn-accent{background:var(--emerald); color:#fff; box-shadow:0 6px 16px -8px rgba(15,155,118,.7)}
+.btn-accent:hover{background:var(--emerald-deep)}
+.btn-outline{background:#fff; color:var(--slate-700); border-color:var(--line); box-shadow:var(--shadow-sm)}
+.btn-outline:hover{border-color:var(--slate-300); color:var(--ink); background:#fff}
+.btn-ghost{background:transparent; color:var(--slate-600)}
+.btn-ghost:hover{background:var(--bg-soft); color:var(--ink)}
+.btn-sm{padding:8px 13px; font-size:13px; border-radius:9px}
+.btn .ico{width:15px; height:15px; flex:0 0 auto; opacity:.9}
+
+/* ---------- hero ---------- */
+.hero{position:relative; padding:132px 0 72px; overflow:hidden}
+.hero::before{
+  content:""; position:absolute; inset:-160px -10% auto -10%; height:660px; z-index:-2;
+  background:
+    radial-gradient(52% 62% at 78% 18%, rgba(15,155,118,.13), transparent 70%),
+    radial-gradient(44% 54% at 12% 8%, rgba(56,189,248,.10), transparent 70%);
+  filter:blur(2px);
+}
+.hero::after{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background-image:linear-gradient(var(--line-2) 1px, transparent 1px), linear-gradient(90deg, var(--line-2) 1px, transparent 1px);
+  background-size:64px 64px; background-position:center -1px;
+  mask-image:radial-gradient(70% 60% at 50% 30%, #000 0%, transparent 78%);
+  -webkit-mask-image:radial-gradient(70% 60% at 50% 30%, #000 0%, transparent 78%);
+  opacity:.7;
+}
+.hero-grid{display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr); gap:56px; align-items:center}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:9px;
+  font-size:11.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--emerald-deep); background:rgba(236,253,245,.9);
+  border:1px solid var(--emerald-line); border-radius:999px; padding:7px 14px 7px 11px;
+}
+.eyebrow .dot{width:6px; height:6px; border-radius:50%; background:var(--emerald); box-shadow:0 0 0 3px rgba(15,155,118,.16)}
+.hero h1{margin:22px 0 0; display:flex; align-items:baseline; gap:16px; flex-wrap:wrap}
+.hero h1 .name{font-size:clamp(2.7rem, 5.6vw, 4.1rem); font-weight:800; letter-spacing:-0.06em; line-height:1}
+.hero h1 .name-en{font-size:clamp(.8rem, 1.5vw, .95rem); font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--slate-400)}
+.lede{margin-top:26px; font-size:clamp(1.16rem, 2.1vw, 1.48rem); line-height:1.62; font-weight:500; color:var(--slate-800); letter-spacing:-0.03em}
+.lede strong{font-weight:700; color:var(--ink); box-shadow:inset 0 -0.42em 0 rgba(15,155,118,.16)}
+.hero-meta{margin-top:18px; font-size:14.5px; color:var(--slate-500); display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+.hero-meta .sep{width:3px; height:3px; border-radius:50%; background:var(--slate-300)}
+.tags{display:flex; flex-wrap:wrap; gap:7px; margin-top:22px}
+.tag{font-size:12.5px; font-weight:550; color:var(--slate-600); background:var(--bg-soft-2); border:1px solid var(--line-2); border-radius:999px; padding:5px 11px}
+.hero-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:30px}
+.legend-inline{margin-top:26px; font-size:12.5px; color:var(--slate-500); display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.legend-inline .b{margin-right:2px}
+
+/* legend badges */
+.b{display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:700; letter-spacing:.01em; border-radius:6px; padding:2px 7px; line-height:1.6; white-space:nowrap; vertical-align:middle}
+.b-ok{background:var(--emerald-soft); color:var(--emerald-ink); border:1px solid var(--emerald-line)}
+.b-goal{background:var(--amber-soft); color:var(--amber); border:1px solid var(--amber-line)}
+.b-todo{background:#fff; color:var(--slate-500); border:1px dashed var(--slate-300)}
+
+/* metric card */
+.metric-card{
+  position:relative; background:#fff; border:1px solid var(--line); border-radius:22px;
+  padding:24px 24px 20px; box-shadow:var(--shadow-lg);
+}
+.metric-card::before{
+  content:""; position:absolute; top:0; left:24px; right:24px; height:3px; border-radius:0 0 3px 3px;
+  background:linear-gradient(90deg, var(--emerald), #2dd4bf 55%, #38bdf8);
+}
+.metric-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:4px}
+.metric-head h2{font-size:14.5px; font-weight:700; letter-spacing:-0.02em}
+.metric-head span{font-size:11px; color:var(--slate-400); font-weight:600}
+.metrics{display:grid; grid-template-columns:1fr 1fr; gap:2px; margin-top:14px}
+.metrics li{padding:15px 14px 15px 0; border-top:1px solid var(--line-2)}
+.metrics li:nth-child(odd){padding-right:16px; border-right:1px solid var(--line-2)}
+.metrics li:nth-child(even){padding-left:16px}
+.metrics li:nth-child(1),.metrics li:nth-child(2){border-top:0; padding-top:6px}
+.metrics b{display:block; font-size:clamp(1.3rem, 2.2vw, 1.62rem); font-weight:800; letter-spacing:-0.045em; color:var(--ink); line-height:1.15; font-variant-numeric:tabular-nums}
+.metrics b em{font-style:normal; font-size:.62em; font-weight:700; color:var(--slate-400); margin:0 2px}
+.metrics span{display:block; margin-top:5px; font-size:12px; line-height:1.45; color:var(--slate-500); word-break:keep-all}
+.metric-foot{margin-top:16px; padding-top:13px; border-top:1px solid var(--line-2); font-size:11.5px; color:var(--slate-400); display:flex; align-items:center; gap:6px; flex-wrap:wrap}
+
+/* ---------- sections ---------- */
+.section{padding:84px 0; border-top:1px solid var(--line-2); position:relative}
+.section.alt{background:linear-gradient(180deg, #fbfdfe, #f7fafb)}
+.section-head{max-width:760px; margin-bottom:44px}
+.sec-num{
+  display:inline-block; font-size:11.5px; font-weight:800; letter-spacing:.18em;
+  color:var(--emerald); margin-bottom:14px; font-variant-numeric:tabular-nums;
+}
+.section-head h2{font-size:clamp(1.7rem, 3.1vw, 2.25rem); font-weight:750; letter-spacing:-0.045em}
+.section-head p{margin-top:14px; font-size:15.5px; line-height:1.75; color:var(--slate-500); word-break:keep-all}
+.section-head p strong{color:var(--slate-800); font-weight:650}
+
+/* ---------- profile ---------- */
+.profile-grid{display:grid; grid-template-columns:minmax(0,1.32fr) minmax(0,.78fr); gap:48px; align-items:start}
+.prose p{font-size:16.5px; line-height:1.85; color:var(--slate-600); word-break:keep-all}
+.prose p + p{margin-top:18px}
+.prose p:first-child{font-size:19px; line-height:1.7; color:var(--slate-800); font-weight:550; letter-spacing:-0.025em}
+.prose em{font-style:normal; background:linear-gradient(transparent 62%, rgba(15,155,118,.18) 62%); font-weight:600; color:var(--slate-800)}
+
+.fact-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:26px 24px; box-shadow:var(--shadow-sm)}
+.fact-card h3{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--slate-400); font-weight:700; margin-bottom:16px}
+.facts{display:grid; gap:15px}
+.facts div{display:grid; grid-template-columns:78px 1fr; gap:10px; font-size:13.5px; line-height:1.6}
+.facts dt{color:var(--slate-400); font-weight:600; font-size:12.5px; padding-top:1px}
+.facts dd{margin:0; color:var(--slate-700); word-break:keep-all}
+.facts dd b{font-weight:650; color:var(--ink)}
+.facts .note{margin-top:14px; padding-top:14px; border-top:1px solid var(--line-2); font-size:12.5px; color:var(--slate-500); line-height:1.65}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative; display:grid; gap:8px}
+.timeline::before{content:""; position:absolute; left:9px; top:10px; bottom:22px; width:1.5px; background:linear-gradient(180deg, var(--emerald-line), var(--line) 55%, transparent)}
+.tl-item{position:relative; padding:22px 0 26px 42px; display:grid; grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr); gap:32px}
+.tl-item::before{
+  content:""; position:absolute; left:3px; top:29px; width:14px; height:14px; border-radius:50%;
+  background:#fff; border:2px solid var(--slate-300);
+}
+.tl-item.now::before{border-color:var(--emerald); background:var(--emerald); box-shadow:0 0 0 4px rgba(15,155,118,.14)}
+.tl-when{font-size:12.5px; font-weight:700; letter-spacing:.04em; color:var(--slate-400); font-variant-numeric:tabular-nums; padding-top:2px}
+.tl-when.now{color:var(--emerald-deep)}
+.tl-body h3{font-size:18px; font-weight:700; letter-spacing:-0.03em}
+.tl-org{margin-top:5px; font-size:13.5px; color:var(--slate-500); font-weight:550}
+.tl-body ul{margin-top:12px; display:grid; gap:7px}
+.tl-body li{position:relative; padding-left:13px; font-size:14px; line-height:1.65; color:var(--slate-600); word-break:keep-all}
+.tl-body li::before{content:""; position:absolute; left:0; top:.66em; width:4px; height:4px; border-radius:50%; background:var(--slate-300)}
+.tl-body li b{color:var(--slate-800); font-weight:650}
+
+.role-card{margin-top:18px; background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:28px 28px 24px; box-shadow:var(--shadow-sm)}
+.role-card h3{font-size:14px; font-weight:700; display:flex; align-items:center; gap:8px}
+.role-card h3 .chip{font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--slate-400); font-weight:700; background:var(--bg-soft); border-radius:5px; padding:3px 7px}
+.role-list{display:grid; grid-template-columns:1fr 1fr; gap:2px 28px; margin-top:16px}
+.role-list li{position:relative; padding:8px 0 8px 22px; font-size:13.8px; color:var(--slate-600); border-top:1px solid var(--line-2); line-height:1.55}
+.role-list li:nth-child(1),.role-list li:nth-child(2){border-top:0}
+.role-list li::before{
+  content:"✓"; position:absolute; left:0; top:8px; font-size:11px; font-weight:800; color:var(--emerald);
+}
+.role-list li b{color:var(--ink); font-weight:650}
+
+/* ---------- strengths ---------- */
+.strengths{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.strength{
+  position:relative; background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+  padding:24px 22px 22px; box-shadow:var(--shadow-sm); transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.strength:hover{transform:translateY(-3px); box-shadow:var(--shadow-md); border-color:var(--emerald-line)}
+.strength .idx{font-size:11px; font-weight:800; letter-spacing:.12em; color:var(--emerald); font-variant-numeric:tabular-nums}
+.strength h3{margin-top:12px; font-size:17px; letter-spacing:-0.03em; line-height:1.4}
+.strength p{margin-top:10px; font-size:13.5px; line-height:1.7; color:var(--slate-500); word-break:keep-all}
+.strength .ev{margin-top:14px; padding-top:12px; border-top:1px dashed var(--line); font-size:12px; color:var(--slate-400); line-height:1.6}
+.strength .ev b{color:var(--slate-600); font-weight:650}
+
+/* ---------- projects ---------- */
+.proj-toolbar{display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:20px; flex-wrap:wrap}
+.proj-toolbar p{font-size:13px; color:var(--slate-400)}
+.proj-list{display:grid; gap:14px}
+.project{
+  background:#fff; border:1px solid var(--line); border-radius:20px; overflow:hidden;
+  transition:border-color .25s ease, box-shadow .25s ease;
+}
+.project[open]{border-color:#d7e3ec; box-shadow:var(--shadow-md)}
+.project:hover{border-color:#dbe5ee}
+.project > summary{
+  position:relative; list-style:none; cursor:pointer; padding:26px 28px; display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto; gap:20px; align-items:start;
+  transition:background .2s ease;
+}
+.project > summary::-webkit-details-marker{display:none}
+.project > summary:hover{background:#fcfdfe}
+.p-no{
+  font-size:11.5px; font-weight:800; letter-spacing:.1em; color:var(--emerald);
+  background:var(--emerald-soft); border:1px solid var(--emerald-line);
+  border-radius:7px; padding:4px 8px; margin-top:3px; font-variant-numeric:tabular-nums;
+}
+.p-main h3{font-size:clamp(1.05rem, 1.9vw, 1.28rem); font-weight:700; letter-spacing:-0.03em; line-height:1.42}
+.p-kicker{margin-top:8px; display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; font-size:12.5px; color:var(--slate-400); font-weight:550}
+.p-kicker .sep{width:3px; height:3px; border-radius:50%; background:var(--slate-300)}
+.p-sum{margin-top:12px; font-size:14px; line-height:1.7; color:var(--slate-500); max-width:70ch; word-break:keep-all}
+.p-chips{display:flex; flex-wrap:wrap; gap:6px; margin-top:14px}
+.p-chip{font-size:11.5px; font-weight:650; color:var(--slate-600); background:var(--bg-soft); border:1px solid var(--line-2); border-radius:6px; padding:3px 8px}
+.p-chip.ok{color:var(--emerald-ink); background:var(--emerald-soft); border-color:var(--emerald-line)}
+.p-toggle{
+  display:grid; place-items:center; width:34px; height:34px; border-radius:50%;
+  border:1px solid var(--line); background:#fff; color:var(--slate-500); flex:0 0 auto;
+  transition:transform .25s ease, background .2s ease, color .2s ease, border-color .2s ease;
+}
+.project[open] .p-toggle{transform:rotate(180deg); background:var(--ink); border-color:var(--ink); color:#fff}
+.p-body{padding:0 28px 30px; border-top:1px solid var(--line-2); margin-top:0; padding-top:26px}
+.p-body > *:first-child{margin-top:0}
+
+.blocks{display:grid; grid-template-columns:1fr 1fr; gap:22px 34px}
+.block{min-width:0}
+.block.full{grid-column:1 / -1}
+.block h4{
+  font-size:11.5px; font-weight:750; letter-spacing:.13em; text-transform:uppercase;
+  color:var(--slate-400); margin-bottom:10px; display:flex; align-items:center; gap:6px;
+}
+.block h4 .b{text-transform:none; letter-spacing:0}
+.block p{font-size:14px; line-height:1.78; color:var(--slate-600); word-break:keep-all}
+.block p + p{margin-top:8px}
+.block ul{display:grid; gap:7px; margin-top:2px}
+.block ul li{position:relative; padding-left:14px; font-size:13.8px; line-height:1.68; color:var(--slate-600); word-break:keep-all}
+.block ul li::before{content:""; position:absolute; left:1px; top:.66em; width:4px; height:4px; border-radius:50%; background:var(--emerald); opacity:.75}
+.block ul li b{color:var(--ink); font-weight:650}
+.block ul.plain li::before{background:var(--slate-300)}
+
+.panel{border-radius:14px; padding:18px 20px; border:1px solid var(--line); background:var(--bg-soft)}
+.panel.ok{background:linear-gradient(180deg,#f4fdf9,#f9fefb); border-color:var(--emerald-line)}
+.panel.honest{background:#fffdf7; border-color:var(--amber-line)}
+.panel.quote{background:#f8fbfd; border-color:#e2edf4}
+.panel h4{margin-bottom:8px}
+.panel.honest h4{color:var(--amber)}
+.panel.ok h4{color:var(--emerald-deep)}
+.panel p{font-size:13.8px}
+.panel ul li::before{background:var(--slate-300)}
+.panel.ok ul li::before{background:var(--emerald)}
+.panel.honest ul li::before{background:#e3b273}
+
+.keyline{
+  grid-column:1 / -1; margin-top:4px; padding:16px 20px; border-left:3px solid var(--emerald);
+  background:linear-gradient(90deg, rgba(236,253,245,.75), rgba(236,253,245,0));
+  border-radius:0 10px 10px 0; font-size:14.5px; line-height:1.7; color:var(--emerald-ink); font-weight:550; word-break:keep-all;
+}
+
+.table-mini{width:100%; border-collapse:collapse; margin-top:4px; font-size:13.2px}
+.table-mini th,.table-mini td{text-align:left; padding:9px 10px; border-bottom:1px solid var(--line-2); vertical-align:top; line-height:1.6}
+.table-mini th{font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--slate-400); font-weight:700; border-bottom:1px solid var(--line)}
+.table-mini td{color:var(--slate-600)}
+.table-mini td:first-child{color:var(--ink); font-weight:650; white-space:nowrap}
+.table-mini tr:last-child td{border-bottom:0}
+
+.sub-item + .sub-item{margin-top:20px; padding-top:20px; border-top:1px dashed var(--line)}
+.sub-item h5{margin:0 0 8px; font-size:14.5px; font-weight:700; letter-spacing:-0.02em; color:var(--ink); display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.sub-item h5 span{font-size:11.5px; font-weight:600; color:var(--slate-400); letter-spacing:0}
+.sub-item h5 .step{margin-right:-2px}
+
+/* numbered step badge */
+.step{
+  display:inline-grid; place-items:center; width:19px; height:19px; flex:0 0 auto;
+  border-radius:6px; background:var(--emerald-soft); border:1px solid var(--emerald-line);
+  color:var(--emerald-deep); font-size:10.5px; font-weight:800; letter-spacing:0;
+  font-variant-numeric:tabular-nums; vertical-align:middle;
+}
+.table-mini td:first-child .step{margin-right:6px}
+
+/* ordered process list */
+ol.steps{counter-reset:s; display:grid; gap:6px; margin-top:2px}
+ol.steps li{counter-increment:s; position:relative; padding-left:25px; font-size:13.8px; line-height:1.6; color:var(--slate-600); word-break:keep-all}
+ol.steps li::before{
+  content:counter(s); position:absolute; left:0; top:.2em; width:17px; height:17px;
+  display:grid; place-items:center; border-radius:5px; background:#fff; border:1px solid var(--line);
+  color:var(--slate-500); font-size:9.5px; font-weight:800; font-variant-numeric:tabular-nums;
+}
+
+/* ---------- skills ---------- */
+.skill-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+.skill{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow-sm)}
+.skill-top{display:flex; align-items:center; gap:10px}
+.skill-ico{width:32px; height:32px; border-radius:9px; display:grid; place-items:center; background:var(--emerald-soft); color:var(--emerald-deep); border:1px solid var(--emerald-line); flex:0 0 auto}
+.skill h3{font-size:16px; letter-spacing:-0.03em}
+.skill ul{margin-top:16px; display:grid; gap:8px}
+.skill li{position:relative; padding-left:18px; font-size:13.6px; line-height:1.65; color:var(--slate-600); word-break:keep-all}
+.skill li::before{content:"→"; position:absolute; left:0; top:0; color:var(--emerald); font-size:12px; font-weight:700}
+.skill li b{color:var(--ink); font-weight:650}
+
+.spec-table{margin-top:16px; background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-sm)}
+.spec-row{display:grid; grid-template-columns:132px minmax(0,1fr); gap:20px; padding:16px 24px; border-top:1px solid var(--line-2); font-size:13.8px; line-height:1.65}
+.spec-row:first-child{border-top:0}
+.spec-row dt{font-size:12px; font-weight:700; letter-spacing:.06em; color:var(--slate-400); text-transform:uppercase; padding-top:2px}
+.spec-row dd{margin:0; color:var(--slate-600); word-break:keep-all}
+.spec-row dd b{color:var(--ink); font-weight:650}
+.spec-note{margin-top:14px; font-size:12.8px; color:var(--slate-500); line-height:1.7; padding-left:14px; border-left:2px solid var(--emerald-line); word-break:keep-all}
+
+/* ---------- appendix ---------- */
+.appendix{display:grid; gap:12px}
+.camp{background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden}
+.camp summary{
+  list-style:none; cursor:pointer; padding:18px 22px; display:flex; align-items:center; gap:14px;
+}
+.camp summary::-webkit-details-marker{display:none}
+.camp summary:hover{background:#fcfdfe}
+.camp .camp-no{font-size:11px; font-weight:800; color:var(--slate-400); letter-spacing:.1em; font-variant-numeric:tabular-nums}
+.camp .camp-t{font-size:15px; font-weight:650; letter-spacing:-0.02em; color:var(--ink)}
+.camp .camp-y{margin-left:auto; font-size:11.5px; color:var(--slate-400); font-weight:600}
+.camp .camp-txt{font-size:13px; color:var(--slate-500); margin-top:3px; line-height:1.6}
+.camp[open] summary{border-bottom:1px solid var(--line-2)}
+.camp-body{padding:18px 22px 22px; display:grid; grid-template-columns:1fr 1fr; gap:14px 26px}
+.camp-body p{font-size:13.5px; line-height:1.72; color:var(--slate-600); word-break:keep-all}
+.camp-body .insight{grid-column:1 / -1; padding:12px 14px; background:var(--bg-soft); border-radius:9px; font-size:13px; color:var(--slate-700); line-height:1.65}
+.camp-body .insight b{color:var(--emerald-deep)}
+
+/* ---------- next ---------- */
+.next-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.next{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:26px 24px; box-shadow:var(--shadow-sm); position:relative; overflow:hidden}
+.next::before{content:""; position:absolute; top:0; left:0; right:0; height:2px; background:linear-gradient(90deg, var(--emerald), transparent)}
+.next .n{font-size:11px; font-weight:800; color:var(--emerald); letter-spacing:.14em; font-variant-numeric:tabular-nums}
+.next h3{margin-top:12px; font-size:16px; line-height:1.5; letter-spacing:-0.03em}
+.next p{margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); font-size:13px; line-height:1.7; color:var(--slate-500); word-break:keep-all}
+.next p b{color:var(--slate-700); font-weight:650}
+
+/* ---------- contact ---------- */
+.contact{position:relative; background:var(--ink); color:#e2e8f0; padding:78px 0 0; overflow:hidden}
+.contact::before{
+  content:""; position:absolute; inset:auto -20% -60% -20%; height:520px;
+  background:radial-gradient(50% 60% at 50% 50%, rgba(15,155,118,.28), transparent 70%);
+  pointer-events:none;
+}
+.contact .wrap{position:relative; z-index:1}
+.contact .eyebrow{background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.14); color:#6ee7b7}
+.contact h2{margin-top:20px; font-size:clamp(1.8rem, 3.6vw, 2.6rem); color:#fff; letter-spacing:-0.045em; line-height:1.32}
+.contact h2 span{color:#6ee7b7}
+.contact-sub{margin-top:16px; font-size:15px; color:#94a3b8; max-width:52ch; line-height:1.75; word-break:keep-all}
+.contact-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.85fr); gap:44px; margin-top:40px; align-items:start}
+.mail{
+  display:inline-flex; align-items:center; gap:12px; font-size:clamp(1.05rem, 2.4vw, 1.42rem); font-weight:650;
+  color:#fff; letter-spacing:-0.02em; padding-bottom:6px; border-bottom:1px solid rgba(255,255,255,.22);
+  transition:border-color .2s ease, color .2s ease;
+}
+.mail:hover{border-color:#6ee7b7; color:#6ee7b7}
+.contact-note{margin-top:18px; font-size:12.8px; color:#94a3b8; line-height:1.8}
+.links{display:grid; grid-template-columns:1fr 1fr; gap:2px 24px}
+.links a{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:13px 0; border-bottom:1px solid rgba(255,255,255,.09);
+  font-size:14px; color:#cbd5e1; transition:color .2s ease, border-color .2s ease;
+}
+.links a:hover{color:#fff; border-color:rgba(110,231,183,.5)}
+.links a span{font-size:11.5px; color:#64748b; letter-spacing:.02em}
+.links a:hover span{color:#6ee7b7}
+.contact-foot{
+  margin-top:56px; padding:22px 0 28px; border-top:1px solid rgba(255,255,255,.09);
+  display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;
+  font-size:12px; color:#64748b;
+}
+.contact-foot .legend-dark{display:flex; gap:10px; flex-wrap:wrap}
+.contact-foot .b{background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.14); color:#cbd5e1}
+.contact-foot .b-ok{color:#6ee7b7}
+
+/* ---------- print button floating ---------- */
+.print-fab{display:none}
+
+/* ---------- reveal (progressive enhancement: visible without JS) ---------- */
+.reveal{opacity:1; transform:none}
+.js .reveal{opacity:0; transform:translateY(14px); transition:opacity .6s cubic-bezier(.22,.61,.36,1), transform .6s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.in{opacity:1; transform:none}
+
+/* ============================================================
+   responsive
+   ============================================================ */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr; gap:40px}
+  .metric-card{max-width:560px}
+  .profile-grid{grid-template-columns:1fr; gap:32px}
+  .strengths{grid-template-columns:1fr; gap:12px}
+  .strength{display:grid; grid-template-columns:auto 1fr; gap:0 18px; align-items:start}
+  .strength .idx{grid-row:span 3; padding-top:3px}
+  .strength h3{margin-top:0}
+  .next-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr; gap:32px}
+  .tl-item{grid-template-columns:1fr; gap:8px}
+}
+@media (max-width:860px){
+  .nav{display:none}
+  .header-actions{margin-left:auto}
+  .hero{padding:110px 0 56px}
+  .section{padding:64px 0}
+  .blocks{grid-template-columns:1fr; gap:20px}
+  .role-list{grid-template-columns:1fr}
+  .role-list li:nth-child(2){border-top:1px solid var(--line-2)}
+  .skill-grid{grid-template-columns:1fr}
+  .project > summary{padding:22px 20px; gap:14px; grid-template-columns:auto minmax(0,1fr)}
+  .p-main{padding-right:38px}
+  .p-toggle{display:grid; position:absolute; top:20px; right:14px; width:30px; height:30px}
+  .p-body{padding:0 20px 24px; padding-top:22px}
+  .p-sum{margin-top:10px}
+  .camp-body{grid-template-columns:1fr}
+  .links{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .header-inner{height:60px; gap:12px}
+  .brand-text span{display:none}
+  .header-actions .btn-ghost{display:none}
+  .hero{padding:96px 0 44px}
+  .eyebrow{font-size:10.5px; letter-spacing:.09em; padding:6px 11px 6px 9px}
+  .eyebrow .eb-x{display:none}
+  .hero-meta{flex-direction:column; align-items:flex-start; gap:3px}
+  .hero-meta .sep{display:none}
+  .legend-inline{display:none}
+  .p-kicker .sep{display:none}
+  .p-kicker{gap:4px 8px}
+  .hero h1{gap:10px}
+  .hero h1 .name{font-size:2.55rem}
+  .lede{font-size:1.1rem; margin-top:20px}
+  .hero-meta{font-size:13px}
+  .metrics b{font-size:1.22rem}
+  .metric-card{padding:20px 18px 16px}
+  .metrics li{padding:12px 10px 12px 0}
+  .metrics li:nth-child(even){padding-left:12px}
+  .facts div{grid-template-columns:70px 1fr; font-size:13px}
+  .spec-row{grid-template-columns:1fr; gap:4px; padding:14px 18px}
+  .section-head{margin-bottom:32px}
+  .project > summary{padding:20px 16px}
+  .p-main{padding-right:32px}
+  .p-toggle{top:16px; right:12px}
+  .p-body{padding:0 16px 22px; padding-top:20px}
+  .sub-item + .sub-item{margin-top:16px; padding-top:16px}
+  .table-mini th:nth-child(2),.table-mini td:nth-child(2){display:none}
+  .contact-foot{flex-direction:column; align-items:flex-start}
+}
+@media (max-width:720px){ .br-lg{display:none} }
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important; transition-duration:.01ms !important}
+  .js .reveal{opacity:1; transform:none}
+}
+
+/* ============================================================
+   print / PDF
+   ============================================================ */
+@page{size:A4; margin:13mm 12mm}
+@media print{
+  html{scroll-behavior:auto; scroll-padding-top:0}
+  body{background:#fff; color:#111; font-size:10.2pt; line-height:1.55}
+  .site-header,.progress-track,.hero-actions,.proj-toolbar,.p-toggle,.print-fab,.skip,[data-print]{display:none !important}
+  .hero{padding:0 0 18pt; page-break-after:avoid}
+  .hero::before,.hero::after{display:none}
+  .hero-grid{grid-template-columns:1.15fr .85fr; gap:18pt}
+  .eyebrow{white-space:nowrap}
+  .eyebrow .eb-x{display:none}
+  .hero-meta{font-size:8.4pt}
+  .section{padding:16pt 0; border-top:1px solid #dfe6ec; page-break-inside:auto}
+  .section.alt{background:none}
+  .section-head{margin-bottom:12pt}
+  .section-head h2{font-size:16pt}
+  .section-head p{font-size:9.4pt}
+  .wrap{max-width:none; padding:0}
+  .metric-card{box-shadow:none; border:1px solid #dbe3ea; padding:12pt}
+  .metrics b{font-size:13pt}
+  .profile-grid{grid-template-columns:1fr; gap:12pt}
+  .fact-card{break-inside:avoid; padding:11pt 13pt}
+  .facts{grid-template-columns:1fr 1fr; gap:8pt 22pt}
+  .facts div{grid-template-columns:64px 1fr; font-size:8.6pt}
+  .facts .note{grid-column:1 / -1}
+  .prose p{font-size:9.6pt; line-height:1.62}
+  .prose p:first-child{font-size:10.4pt}
+  .project{box-shadow:none !important; break-inside:auto; page-break-inside:auto; border:1px solid #dbe3ea}
+  .project:hover{border-color:#dbe3ea}
+  .project > summary{padding:12pt 14pt; break-inside:avoid; break-after:avoid; page-break-after:avoid}
+  .block{break-inside:avoid}
+  .keyline,.table-mini,.sub-item h5{break-inside:avoid; break-after:avoid}
+  .role-list{grid-template-columns:1fr 1fr}
+  .p-body{border-top:1px solid #eef2f6; padding:0 14pt 14pt; padding-top:12pt}
+  .blocks{gap:10pt 20pt}
+  .block p,.block ul li{font-size:8.9pt; line-height:1.55}
+  .block h4{font-size:7.6pt}
+  .panel{padding:9pt 11pt; break-inside:avoid}
+  .panel p{font-size:8.8pt}
+  .keyline{font-size:9.4pt; padding:9pt 12pt}
+  .strengths,.skill-grid,.next-grid{grid-template-columns:repeat(3,1fr); gap:8pt}
+  .strength,.skill,.next{padding:11pt; box-shadow:none; break-inside:avoid}
+  .skill-grid{grid-template-columns:1fr 1fr}
+  .strength p,.skill li,.next p{font-size:8.6pt}
+  .contact{background:#fff; color:#111; padding:18pt 0 0; border-top:2px solid #0b1220}
+  .contact::before{display:none}
+  .contact h2,.contact h2 span{color:#0b1220}
+  .contact-sub,.contact-note{color:#475569}
+  .mail{color:#0b1220; border-color:#94a3b8; font-size:12pt}
+  .links a{color:#334155; border-color:#e2e8f0; padding:6pt 0}
+  .links a span{color:#64748b}
+  .contact-foot{color:#64748b; border-color:#e2e8f0; margin-top:16pt}
+  details > .camp-body, details .p-body{display:block !important}
+  .reveal,.js .reveal{opacity:1 !important; transform:none !important}
+  .tl-item{padding:10pt 0 12pt 28pt; page-break-inside:avoid; grid-template-columns:32mm 1fr; gap:10pt}
+  .section-head{break-inside:avoid; break-after:avoid; page-break-after:avoid}
+  .strengths,.skill-grid,.next-grid,.appendix{break-inside:auto}
+  .role-card{break-inside:avoid}
+  .role-card,.fact-card,.spec-table{box-shadow:none}
+  .tag,.p-chip,.b{font-size:7.6pt}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<div class="progress-track" aria-hidden="true"><span class="progress-bar" id="progressBar"></span></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="맨 위로">
+      <span class="brand-mark" aria-hidden="true">HS</span>
+      <span class="brand-text"><b>황시연</b><span>Service Planner</span></span>
+    </a>
+    <nav class="nav" aria-label="섹션 이동">
+      <a href="#profile">프로필</a>
+      <a href="#career">경력</a>
+      <a href="#projects">프로젝트</a>
+      <a href="#skills">역량</a>
+      <a href="#contact">연락</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="mailto:dlatnsdms2@naver.com">이메일</a>
+      <button class="btn btn-primary btn-sm" type="button" data-print>
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+        PDF 저장
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Service Planner<span class="eb-x"> · Domain Infrastructure B2B/B2C</span></p>
+
+        <h1><span class="name">황시연</span><span class="name-en">Siyeon Hwang</span></h1>
+
+        <p class="lede">정책·정산·외부 연동처럼 <strong>예외가 많은 로직을 끝까지 설계</strong>하고,<br class="br-lg"> AI로 화면까지 직접 만들어 검증합니다.</p>
+
+        <p class="hero-meta">
+          <span>가비아 도메인사업팀</span><i class="sep" aria-hidden="true"></i>
+          <span>서비스·사업 기획</span><i class="sep" aria-hidden="true"></i>
+          <span>2024.05 – 현재 · 2년 6개월</span>
+        </p>
+
+        <ul class="tags" aria-label="키워드">
+          <li class="tag">#정책설계</li>
+          <li class="tag">#예외케이스</li>
+          <li class="tag">#B2B어드민</li>
+          <li class="tag">#AI프로토타이핑</li>
+          <li class="tag">#글로벌파트너</li>
+        </ul>
+
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="mailto:dlatnsdms2@naver.com">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            dlatnsdms2@naver.com
+          </a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/siyeon-hwang-416a62243/" target="_blank" rel="noopener noreferrer">
+            LinkedIn <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <p class="legend-inline">
+          <span class="b b-ok">✅ 검증</span> 노션에 실적으로 기록된 수치
+          <span class="b b-goal">🎯 목표</span> 목표·계획으로 적힌 수치
+          <span class="b b-todo">⬜ 미확인</span> 아직 확인 전
+        </p>
+      </div>
+
+      <aside class="metric-card reveal" aria-label="핵심 지표 6가지 (모두 검증된 실적)">
+        <div class="metric-head">
+          <h2>숫자로 보는 6가지</h2>
+          <span>전부 ✅ 실적</span>
+        </div>
+        <ul class="metrics">
+          <li>
+            <b>0<em>건</em></b>
+            <span>대형 이커머스 파트너 연동<br>배포 후 오류 접수</span>
+          </li>
+          <li>
+            <b>10분<em>→</em>1분</b>
+            <span>파트너 환불 처리 시간<br>(수동 4단계 → 버튼 1개)</span>
+          </li>
+          <li>
+            <b>432<em>건</em></b>
+            <span>파트너 기술·정책 문의<br>업무일 24시간 내 응대</span>
+          </li>
+          <li>
+            <b>56명<em>·</em>95개</b>
+            <span>사내 New gTLD 공모전<br>참가자·아이디어 (목표의 187%)</span>
+          </li>
+          <li>
+            <b>25<em>개</em></b>
+            <span>직접 계약·운영한<br>시행사 프로모션 TLD</span>
+          </li>
+          <li>
+            <b>228<em>건</em></b>
+            <span>.MY 일반 등록 오픈 후<br>6개월 신규 등록</span>
+          </li>
+        </ul>
+        <p class="metric-foot"><span class="b b-ok">✅</span> 2024–2026 노션 업무 기록 기준 · 2026.11 정리</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ PROFILE ============ -->
+  <section class="section" id="profile">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sec-num">01 — PROFILE</span>
+        <h2>보이지 않는 인프라를, 눈에 보이는 화면으로</h2>
+        <p>도메인은 고객이 직접 만질 수 없는 서비스입니다. 그래서 화면보다 <strong>정책</strong>이, 기능보다 <strong>예외</strong>가 먼저입니다. 그 둘을 함께 설계해 온 2년 6개월입니다.</p>
+      </div>
+
+      <div class="profile-grid">
+        <div class="prose reveal">
+          <p>2024년 5월부터 가비아 도메인사업팀에서 도메인 사업 전략, 제품 설계·개선, 정책·규정 관리, 파트너 어드민 기획을 맡아 왔습니다. 국내 대형 이커머스·호스팅 파트너사와 해외 레지스트리 사이에서, 고객에게는 보이지 않는 정책과 정산 로직을 화면으로 옮기는 일입니다.</p>
+          <p>제가 잘하는 일은 <em>“안 되는 경우”를 먼저 세는 것</em>입니다. 변경이 막히는 조건 11개를 먼저 정의하고, 두 가지 이상이 겹칠 때 무엇을 먼저 보여줄지 정하는 식으로 예외를 설계 단계에서 끝냅니다. 대형 파트너 네임서버 연동은 그렇게 만들어 <strong>배포 후 오류 접수 0건</strong>이었습니다.</p>
+          <p>금액이 움직이는 기능은 환불 버튼 하나로 끝나지 않습니다. <strong>정산·통계·세금계산서·이력 추적까지 같이 정의</strong>해야 실제로 운영됩니다. 파트너 환불을 10분 걸리던 4단계 수동 작업에서 1분짜리 버튼으로 바꾼 일이 그 기준으로 한 일이었습니다.</p>
+          <p>기획서에서 멈추지 않습니다. AI로 프로토타입을 먼저 만들어 확인하고, 반복 업무는 Claude Code로 직접 도구를 만들어 없앴습니다. 해외 시행사와는 영어로 쟁점을 표로 정리해 확인받는 방식으로 합의해 왔습니다.</p>
+        </div>
+
+        <div class="fact-card reveal">
+          <h3>한눈에</h3>
+          <dl class="facts">
+            <div><dt>현재</dt><dd><b>가비아 도메인사업팀</b><br>서비스·사업 기획 (2024.05–)</dd></div>
+            <div><dt>하는 일</dt><dd>도메인 정책·계약·정산, 파트너 어드민, AI 서비스 기획</dd></div>
+            <div><dt>학력</dt><dd>숙명여자대학교 졸업 (2022.08)</dd></div>
+            <div><dt>자격</dt><dd>TOEIC 975 (2023.12) · OPIc IH (2024.12) · SQLD (2023.12)</dd></div>
+            <div><dt>교육</dt><dd>IT 서비스기획자 취업캠프 — SeSAC × 러닝스푼즈 (2023.12–2024.03)<br>영국 어학연수 (2023.03–2023.08)</dd></div>
+            <div><dt>툴</dt><dd>Notion 4/5 · Figma 4/5 · Excel · PowerPoint · Premiere Pro 4/5</dd></div>
+            <div><dt>AI</dt><dd>AI 프로토타이핑 · Claude Code AX 핸즈온 · 프롬프트 설계</dd></div>
+          </dl>
+          <p class="note">SQLD는 정산·통계 지표를 직접 조회해 검증하는 데, TOEIC 975·OPIc IH는 해외 시행사와 영어로 정책을 협의하는 데 씁니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAREER ============ -->
+  <section class="section alt" id="career">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sec-num">02 — CAREER</span>
+        <h2>콘텐츠에서, 서비스 기획으로</h2>
+        <p>작품과 어드민을 검수하던 인턴에서 시작해, 지금은 도메인 사업의 정책과 돈의 흐름을 설계합니다.</p>
+      </div>
+
+      <div class="timeline reveal">
+        <article class="tl-item now">
+          <div class="tl-when now">2024.05 — 현재</div>
+          <div class="tl-body">
+            <h3>가비아 · 도메인사업팀</h3>
+            <p class="tl-org">서비스·사업 기획</p>
+            <ul>
+              <li><b>도메인 사업 전략·운영 계획</b> 수립, 제품 설계 및 지속 개선</li>
+              <li><b>도메인 네임 정책·규칙·규정</b> 관리와 내부 정책 개발·갱신</li>
+              <li><b>파트너 어드민·백오피스</b> 기획 — 환불·정산·FAQ·가상계좌</li>
+              <li><b>외국 고객사와 영어 업무 커뮤니케이션</b>, ICANN New gTLD 대응</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-when">2023.12 — 2024.03</div>
+          <div class="tl-body">
+            <h3>청년취업사관학교(SeSAC) × 러닝스푼즈</h3>
+            <p class="tl-org">IT 서비스기획자 취업캠프 수료</p>
+            <ul>
+              <li>데이팅 앱·분실물 앱·선물하기 큐레이션 3개 프로젝트로 <b>가설 검증과 페르소나 설계</b> 실습</li>
+              <li>첫 가설이 틀렸음을 데이터로 확인하고 니즈를 다시 정의한 경험</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-when">2021.07 — 2022.01</div>
+          <div class="tl-body">
+            <h3>카카오엔터테인먼트 · 콘텐츠편집지원팀</h3>
+            <p class="tl-org">인턴 (체험형)</p>
+            <ul>
+              <li>카카오웹툰 런칭 전 <b>작품·어드민 검수</b>, 앱 오류 전달</li>
+              <li>웹소설 연출 — 서비스가 완성되기 전 단계에서 품질을 보는 일</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="role-card reveal">
+        <h3>가비아에서 실제로 맡은 일 <span class="chip">Notion 경력란 원문 요약</span></h3>
+        <ul class="role-list">
+          <li>도메인 사업 전략 개발</li>
+          <li>제품 설계 및 개선</li>
+          <li>타 기관과의 관계 및 정책 관리</li>
+          <li>사업 전략·운영 계획 수립 및 관리</li>
+          <li>도메인 관련 서비스 설계 및 지속 개선</li>
+          <li>도메인 네임 정책·규칙·규정 관리</li>
+          <li>내부 정책 개발·갱신</li>
+          <li>내부 팀 협력 프로젝트 기획·관리·실행</li>
+          <li><b>외국 고객사와 영어 업무 커뮤니케이션</b></li>
+          <li><b>어드민·백오피스 기획</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sec-num">03 — PROJECTS</span>
+        <h2>네 개의 프로젝트, 하나의 질문</h2>
+        <p>“이 기능이 실제로 운영되려면 무엇이 더 필요한가.” 카드를 누르면 문제·설계·결과와 <strong>아직 확인하지 못한 것</strong>까지 함께 열립니다.</p>
+      </div>
+
+      <div class="proj-toolbar reveal">
+        <p>P1–P4 · 각 카드를 눌러 상세를 확인하세요.</p>
+        <button class="btn btn-outline btn-sm" type="button" id="toggleAll" aria-controls="projectList">전체 펼치기</button>
+      </div>
+
+      <div class="proj-list" id="projectList">
+
+        <!-- ---------- P1 ---------- -->
+        <details class="project reveal" open>
+          <summary>
+            <span class="p-no">P1</span>
+            <div class="p-main">
+              <h3>대형 이커머스 파트너 호스팅 고객 네임서버 기능 연동</h3>
+              <div class="p-kicker"><span>2026.01 – 2026.05</span><i class="sep"></i><span>파트너 연동 · B2C 플로우</span><i class="sep"></i><span>서비스 기획 · 정책 설계</span></div>
+              <p class="p-sum">가비아에 오지 않고 파트너 화면 안에서 네임서버를 바꾸게 만든 일. 설계의 대부분은 “안 되는 경우”를 세는 데 썼습니다.</p>
+              <div class="p-chips"><span class="p-chip ok">오류 접수 0건 ✅</span><span class="p-chip">예외 케이스 11개</span><span class="p-chip">3중 이동 → 한 번에</span></div>
+            </div>
+            <span class="p-toggle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </summary>
+
+          <div class="p-body">
+            <div class="blocks">
+              <div class="block">
+                <h4>상황과 문제</h4>
+                <p>대형 이커머스 파트너에서 호스팅을 쓰는 고객이 도메인 네임서버를 바꾸려면 <b>가비아 사이트로 이동 → 로그인 → 다시 파트너 화면으로 돌아와 값 입력</b>이라는 3중 이동이 필요했습니다.</p>
+                <p>고객은 네임서버 값을 복사·붙여넣기로 옮겨야 했고, 어느 화면에서 무엇을 해야 하는지 알기 어려웠습니다. 파트너 입장에서도 “우리 화면 안에서 끝나지 않는 기능”이었습니다.</p>
+              </div>
+              <div class="block">
+                <h4>가설</h4>
+                <p>파트너 화면 안에서 <b>[로그인 → 본인인증 → 네임서버 확인·변경]</b>을 하나의 플로우로 끝낼 수 있으면 이탈과 오입력이 줄고, 양사 문의도 함께 줄 것이다.</p>
+                <p>그래서 통합 플로우를 설계하는 동시에, <b>변경이 막히는 조건</b>을 먼저 정의하는 쪽에 공수를 배분했습니다.</p>
+              </div>
+
+              <div class="block full">
+                <h4>내가 한 일</h4>
+                <ul>
+                  <li>로그인·본인인증·네임서버 변경을 하나로 잇는 <b>통합 플로우</b> 설계</li>
+                  <li>변경 불가·안내가 필요한 <b>케이스 11개</b>를 먼저 정의 — 본인인증 실패, 소유권 불일치, 잠긴 상태, 미지원 TLD 등</li>
+                  <li>두 건 이상이 동시에 해당할 때의 <b>노출 우선순위</b> 결정 — “왜 안 되는지”를 모른 채 이탈하는 상황을 사전에 차단</li>
+                  <li>파트너·개발·운영 사이의 <b>협의 순서를 구조화</b>해 일정 관리</li>
+                </ul>
+              </div>
+
+              <div class="block">
+                <div class="panel ok">
+                  <h4>결과 <span class="b b-ok">✅ 검증</span></h4>
+                  <ul>
+                    <li>배포 이후 파트너 측 <b>오류 접수 0건</b></li>
+                    <li>가비아 사이트 방문 없이 파트너 화면 안에서 처리 — 수동 복사·붙여넣기 제거</li>
+                    <li>본인인증·변경 불가·안내 케이스 11개 사전 정의</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="block">
+                <div class="panel honest">
+                  <h4>정직하게 남긴 것 <span class="b b-todo">⬜ 미확인</span></h4>
+                  <p>연동 파트너 측 <b>문의 감소율</b>은 상대사 내부 지표라 확보에 한계가 있었습니다. 그래서 다음에는 착수 전에 가비아 내부에서 확인 가능한 대체 지표(관련 문의 태그 건수, 재시도율)를 지정해 두는 방식으로 바꿨습니다.</p>
+                </div>
+              </div>
+
+              <p class="keyline">“기획의 완성도는 기능 목록이 아니라 예외 목록에서 갈립니다. 단순 기능 구현보다 예외 설계에 공수가 더 들고, 그 공수가 실제 문의를 줄입니다.”</p>
+
+              <div class="block full">
+                <h4>배운 점</h4>
+                <p>파트너와 일할 때는 기술 스펙보다 <b>협의 순서</b>를 먼저 구조화해야 일정이 지켜집니다. 여러 유관 부서가 얽혀 초기 요청 일정보다 조금 지연된 뒤로는, 외부 업체 요청이 들어오면 유관 부서 일정을 먼저 조율하는 단계를 앞에 두고 있습니다.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- ---------- P2 ---------- -->
+        <details class="project reveal">
+          <summary>
+            <span class="p-no">P2</span>
+            <div class="p-main">
+              <h3>도메인 파트너 어드민 고도화 — 환불 자동화 · FAQ · 고정식 가상계좌</h3>
+              <div class="p-kicker"><span>2025 – 2026</span><i class="sep"></i><span>파트너 어드민 · 정산 · 셀프서비스</span><i class="sep"></i><span>서비스 기획 · 운영</span></div>
+              <p class="p-sum">돈이 오가는 기능을 정산·통계·이력까지 함께 설계한 일. 반복 문의와 수동 처리를 파트너가 직접 끝낼 수 있게 바꿨습니다.</p>
+              <div class="p-chips"><span class="p-chip ok">10분 이상 → 약 1분 ✅</span><span class="p-chip ok">문의 432건 24시간 내 ✅</span><span class="p-chip">FAQ 2026.11.10 오픈</span><span class="p-chip">신규 파트너사 온보딩 ✅</span></div>
+            </div>
+            <span class="p-toggle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </summary>
+
+          <div class="p-body">
+            <div class="blocks">
+              <div class="block full">
+                <p>세 기능을 한 프로젝트로 묶은 이유는 모두 <b>“파트너가 직접 처리하게 만든다”</b>는 하나의 문제의식(반복 문의·수동 처리 제거)에서 나왔고, 대상도 같은 파트너 어드민이기 때문입니다. 따로 쓰면 세 개의 작은 기능이지만, 묶으면 <b>어드민을 하나의 제품으로 개선한 일</b>이 됩니다.</p>
+              </div>
+
+              <div class="block full sub-item">
+                <h5><span class="step">1</span>환불 자동화 <span>2026</span></h5>
+                <div class="blocks" style="grid-template-columns:1fr 1fr; gap:20px 30px">
+                  <div class="block">
+                    <h4>문제</h4>
+                    <p>파트너 환불 1건에 <b>4단계 수동 작업</b>이 필요했습니다.</p>
+                    <ol class="steps">
+                      <li>이용 내역 수동 확인</li>
+                      <li>세금계산서 처리</li>
+                      <li>회계 처리 수기 조정</li>
+                      <li>정산표·통계 반영</li>
+                    </ol>
+                    <p>건당 <b>10분 이상</b>, 처리 근거도 사람마다 달랐습니다.</p>
+                  </div>
+                  <div class="block">
+                    <h4>내가 결정한 것</h4>
+                    <ul>
+                      <li>예치금 이용 내역에서 <b>[환불] 버튼 한 번</b>으로 처리 — 10분 이상 → 약 1분 내외 <span class="b b-ok">✅</span></li>
+                      <li><b>반영 범위 정의</b>: 파트너 화면의 정산표·등록현황·파트너 통계까지</li>
+                      <li>수동 환불은 ‘기타’ 항목으로 분리해 자동·수동 구분 집계</li>
+                      <li><b>부분 환불 기준을 정책으로 표준화</b> — 가격 오류·중도 해지 등 예외 상황별 환불 기준 정의</li>
+                      <li>수동 환불은 메모 필수 + 작업자 기록 → 처리 근거와 이력 추적</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="block full sub-item">
+                <h5><span class="step">2</span>FAQ — 반복 문의를 콘텐츠로 흡수 <span>2026.11.10 오픈</span></h5>
+                <div class="blocks" style="grid-template-columns:1fr 1fr; gap:20px 30px">
+                  <div class="block">
+                    <h4>설계</h4>
+                    <ul>
+                      <li>기존 1:1 문의 유형을 분석해 콘텐츠 구성</li>
+                      <li>국내·해외 파트너용 <b>8개 카테고리</b>, 키워드 검색, 1:1 문의 연결, 메인 주요 질문 4개 노출</li>
+                      <li>국내/해외 탭 분리, 주요 질문 지정</li>
+                    </ul>
+                  </div>
+                  <div class="block">
+                    <h4>운영을 위한 장치</h4>
+                    <ul>
+                      <li>관리 기능: FAQ 등록·수정, 카테고리 관리</li>
+                      <li><b>개선 지표 화면</b>: 조회수 · 검색어 · ‘검색 결과 없음’ 통계</li>
+                      <li>문의가 줄었는지를 콘텐츠가 스스로 말하게 만드는 구조</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="block sub-item">
+                <h5><span class="step">3</span>고정식 가상계좌 <span>2026.06 –</span></h5>
+                <ul>
+                  <li>충전할 때마다 바뀌는 <b>1회성 계좌 → 파트너 전용 고정 계좌</b></li>
+                  <li><b>웹훅 기반 입금 확인</b> → 예치금 자동 반영, 취소 등 예외 처리 설계</li>
+                  <li>주요 이커머스 파트너사 우선 발급 <span class="b b-ok">✅</span></li>
+                </ul>
+              </div>
+
+              <div class="block sub-item">
+                <h5><span class="step">4</span>파트너 지원 운영 <span>상시</span></h5>
+                <ul>
+                  <li>기술·정책 문의 <b>432건 전건 응대</b>, 업무일 기준 24시간 이내 답변 <span class="b b-ok">✅</span> (추가 확인 필요 건은 선응대 후 후속 안내)</li>
+                  <li>신규 파트너사 <b>계약·계정 생성</b> <span class="b b-ok">✅</span></li>
+                  <li>일괄 정보 변경 기능(2025.11–) — 여러 도메인에 동일 정보를 한 번에 적용</li>
+                </ul>
+              </div>
+
+              <div class="block full">
+                <div class="panel honest">
+                  <h4>정직하게 남긴 것 <span class="b b-todo">⬜ 미확인</span></h4>
+                  <ul>
+                    <li><b>FAQ 문의 감소 효과</b>: 2026.11.10 오픈이라 아직 확인 전입니다. 오픈 전후 월별 문의 건수와 FAQ 조회수를 비교할 예정이고, 실제로 FAQ에 있는 내용을 1:1로 문의한 사례 1건을 확인해 제목·키워드를 보완 중입니다.</li>
+                    <li><b>고정식 계좌 자동 반영 효과</b>: 도입은 끝났지만 우선 발급 대상 파트너사의 실제 입금 이력이 아직 없어 실사용으로 검증하지 못했습니다. 입금 자동 반영과 안내 메일 동작을 모니터링하고, 확인 후 발급 대상 확대를 검토할 계획입니다.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p class="keyline">“금액이 움직이는 기능은 환불 버튼 하나로 끝나지 않습니다. 정산·통계·세금계산서·이력 추적까지 같이 정의해야 그 기능이 실제로 운영됩니다.”</p>
+
+              <div class="block full">
+                <h4>배운 점</h4>
+                <p>도메인 상태와 환불 기능이 연동되면서 일부 상태에서 환불이 제 역할을 못 한 적이 있습니다. <b>기능의 책임 범위와 예외 조건을 더 명확히 정의했어야 했다</b>는 것이 제 결론이고, 이후 개발 협의·검수 단계를 강화했습니다. 그리고 문의를 잘 받는 것으로는 부족합니다. <b>문의가 필요 없게 만드는 쪽</b>으로 일을 옮기고 있습니다.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- ---------- P3 ---------- -->
+        <details class="project reveal">
+          <summary>
+            <span class="p-no">P3</span>
+            <div class="p-main">
+              <h3>AI 도메인 검색 &amp; AI 도메인 가치 평가 <span style="font-weight:550; color:var(--slate-400); font-size:.82em">+ AX 핸즈온</span></h3>
+              <div class="p-kicker"><span>2025 – 2026</span><i class="sep"></i><span>AI 서비스 · 지표 설계 · 내부 도구</span><i class="sep"></i><span>서비스 기획 · 프로토타이핑</span></div>
+              <p class="p-sum">AI를 “써 봤다”가 아니라 정책·지표·검증까지 설계한 일. 확정가 대신 근거와 범위를 보여주는 쪽을 택했습니다.</p>
+              <div class="p-chips"><span class="p-chip">가치 산정 3단계 정책</span><span class="p-chip">퍼널 지표 7개 사전 정의</span><span class="p-chip">Claude Code로 사내 도구 제작</span></div>
+            </div>
+            <span class="p-toggle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </summary>
+
+          <div class="p-body">
+            <div class="blocks">
+              <div class="block full">
+                <h4>서비스</h4>
+                <p>도메인의 <b>잠재 가치(정량) · 핵심 강점(정성) · 활용 아이디어</b>를 한 화면에서 제시하고, 연장·등록·구매대행으로 이어지게 만드는 서비스입니다.</p>
+              </div>
+
+              <div class="block">
+                <h4>내가 설계한 가치 산정 정책 — 3단계</h4>
+                <table class="table-mini">
+                  <tr><td><span class="step">1</span>실거래가</td><td>직접 반영 (연 3% 인플레이션 보정)</td></tr>
+                  <tr><td><span class="step">2</span>유사 거래</td><td>다른 TLD 거래 건수별 비중을 혼합해 환산</td></tr>
+                  <tr><td><span class="step">3</span>키워드 점수</td><td>매력도 5요소 — 거래 데이터가 적을 때 비중이 커짐</td></tr>
+                </table>
+              </div>
+
+              <div class="block">
+                <h4>왜 확정가가 아니라 범위인가</h4>
+                <p>“AI가 가격을 맞힌다”고 말할 수 없기 때문입니다. 그래서 <b>근거를 보여주고, 확정가로 오인되지 않게</b> 설계하는 쪽을 택했습니다.</p>
+                <ul>
+                  <li>가치 구간별 <b>±10~50% 범위</b> 표기 (단일 확정 가격 금지)</li>
+                  <li>상태별 분기: 보유 중 / 등록 가능 / 타인 등록 중 → 연장·신청·구매대행 버튼</li>
+                  <li>미지원 TLD, 입력 오류, 에러 케이스 정의</li>
+                  <li>웹·모바일 UX 설계 + AI 도메인 검색과 연동</li>
+                </ul>
+              </div>
+
+              <div class="block full">
+                <h4>지표를 먼저 정의한 기획</h4>
+                <div class="blocks" style="grid-template-columns:1fr 1fr; gap:20px 30px">
+                  <div class="block">
+                    <h4 style="text-transform:none; letter-spacing:0; font-size:12.5px; color:var(--slate-600)">오픈 전에 정한 퍼널 <span class="b b-ok">✅ 설계 완료</span></h4>
+                    <p>방문자 → 검색 실행 → 결과 도달 → 버튼 클릭률 → 클릭 후 완료 전환율<br><span style="color:var(--slate-400); font-size:12.5px">+ 공유 유입 + 히트맵</span></p>
+                    <p style="margin-top:10px; font-size:12.8px; color:var(--slate-500)">목표치와 함께 미리 정해 두면, 배포 다음 날 바로 개선 과제를 뽑을 수 있습니다.</p>
+                  </div>
+                  <div class="block">
+                    <div class="panel" style="padding:14px 16px">
+                      <h4 style="text-transform:none; letter-spacing:0; font-size:12.5px; color:var(--amber)">목표치 <span class="b b-goal">🎯 목표</span></h4>
+                      <ul class="plain" style="margin-top:4px">
+                        <li>도메인 관련 행동(등록·연장·구매대행) 평균 전환율 <b>3%</b></li>
+                        <li>페이지 평균 참여 시간 <b>30초 이상</b></li>
+                        <li>페이지 이탈률 <b>50% 이내</b></li>
+                      </ul>
+                      <p style="margin-top:8px; font-size:11.8px; color:var(--slate-400)">실적이 아니라 노션에 적어 둔 목표값입니다.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="block">
+                <h4>AI를 쓴 지점</h4>
+                <ul>
+                  <li>화면 프로토타입 제작 → 초기 화면 기획 시간 단축</li>
+                  <li>AI 자체 기획 리뷰 → 정책·화면 누락 점검</li>
+                  <li>OpenAI 플랫폼으로 잠재 가치·강점·아이디어가 의도대로 산출되는지 <b>개발 전에 검증</b></li>
+                </ul>
+              </div>
+
+              <div class="block">
+                <h4>AI 도메인 검색 <span class="b b-ok" style="margin-left:4px">2025</span></h4>
+                <ul>
+                  <li>해외 서비스 조사·벤치마킹으로 핵심 기능 정의</li>
+                  <li>도메인 검색 특성(짧은 문자열, 다국어, TLD 의미)을 반영한 <b>프롬프트 제작</b></li>
+                  <li>UI/UX 설계 주도, 개발팀과 협업해 결과 품질·오류 최소화</li>
+                  <li>서비스 만족도 수집 채널 마련</li>
+                  <li style="margin-top:6px">2026 개선 목표 <span class="b b-goal">🎯</span> 검색 품질 월 1회 개선 · 구매 전환율 상반기 대비 5% 향상 · 에러 케이스 해소</li>
+                </ul>
+              </div>
+
+              <div class="block full sub-item">
+                <h5>AX 핸즈온 — 도메인 원가 스튜디오 <span>Claude Code로 직접 제작</span></h5>
+                <div class="blocks" style="grid-template-columns:1fr 1fr; gap:20px 30px">
+                  <div class="block">
+                    <h4>무엇을 만들었나</h4>
+                    <p>원가 Excel 업로드 → 인상 원가 입력 → <b>보고용 / 등록용 Excel 자동 생성</b>.</p>
+                    <h4 style="margin-top:14px">왜 만들었나</h4>
+                    <p>시행사 원가 인상이 반복되는데, 매번 Excel을 손으로 고치고 두 가지 양식으로 다시 만드는 일이었기 때문입니다.</p>
+                  </div>
+                  <div class="block">
+                    <h4>함께 자동화한 업무</h4>
+                    <ul>
+                      <li>월별 사용액 정산 Sheet 자동 생성</li>
+                      <li>잔액 현황 → 관리 시트 자동 업데이트</li>
+                      <li>반복 요청 접수 → 담당 조직 자동 전달</li>
+                      <li>뉴스레터·정책 공지 AI 번역·요약</li>
+                      <li>ICANN 가이드라인 요약·신청 체크리스트, 정책 동향 모니터링</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="block full">
+                <div class="panel honest">
+                  <h4>정직하게 남긴 것 <span class="b b-todo">⬜ 미확인</span></h4>
+                  <p>가치평가 서비스의 <b>실제 배포 여부와 방문·검색·전환 성과</b>는 아직 별도 확인이 필요합니다. 다만 오픈 전에 퍼널 지표 7개를 정의해 두었기 때문에, 배포 후 개선 과제를 바로 뽑을 수 있는 상태입니다.</p>
+                </div>
+              </div>
+
+              <p class="keyline">“프롬프트는 수단이고, 제 일은 어떤 입력에 어떤 출력이 나와야 하는지 정의하는 것입니다. 기획자가 반복 업무를 직접 없앨 수 있다는 걸 만든 일이 아니라 증명한 일입니다.”</p>
+            </div>
+          </div>
+        </details>
+
+        <!-- ---------- P4 ---------- -->
+        <details class="project reveal">
+          <summary>
+            <span class="p-no">P4</span>
+            <div class="p-main">
+              <h3>신규 최상위 도메인(New gTLD) 신청 프로젝트 &amp; 글로벌 시행사·파트너 사업 기획</h3>
+              <div class="p-kicker"><span>2024 – 2026</span><i class="sep"></i><span>글로벌 · 규제 · 계약</span><i class="sep"></i><span>사업 기획 · 프로젝트 리드</span></div>
+              <p class="p-sum">규제·계약·영문 커뮤니케이션이 얽힌 장기 프로젝트를 끝까지 끌고 간 경험.</p>
+              <div class="p-chips"><span class="p-chip ok">신규 gTLD 신청 프로세스 완료 ✅</span><span class="p-chip ok">글로벌 레지스트리 파트너 RSP 계약 ✅</span><span class="p-chip ok">공모전 56명·95개 ✅</span><span class="p-chip ok">25개 TLD 운영 ✅</span></div>
+            </div>
+            <span class="p-toggle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </summary>
+
+          <div class="p-body">
+            <div class="blocks">
+              <div class="block full sub-item">
+                <h5>신규 gTLD — 레지스트라에서 레지스트리로 <span>ICANN 2026 라운드</span></h5>
+                <p>ICANN 2026 신규 gTLD 라운드에서 <b>신규 최상위 도메인 신청 프로세스 완료</b> <span class="b b-ok">✅</span> — 이후 심사·후속 절차가 진행 중입니다.</p>
+                <div class="blocks" style="grid-template-columns:1fr 1fr; gap:20px 30px; margin-top:14px">
+                  <div class="block">
+                    <h4>내가 직접 한 일</h4>
+                    <ul>
+                      <li>ICANN 신청 가이드라인 분석, 제출 서류 준비 — 법인등기부등본 · 임직원·주요 주주 정보 · 재무제표 · 재무평가 템플릿</li>
+                      <li>백엔드 파트너와 계약 조건 협의 후 <b>글로벌 레지스트리 파트너와 RSP 계약 체결</b> <span class="b b-ok">✅</span></li>
+                      <li>번역 업체 선정 및 번역본 검수, 신청 문자열 확인</li>
+                      <li>신청 후 이의제기 상황 및 후속 프로세스 관리</li>
+                      <li>Brand TLD 제안서 작성 (관리대행 기업 대상 — 사업 추진 중단)</li>
+                    </ul>
+                  </div>
+                  <div class="block">
+                    <h4>AI 활용</h4>
+                    <ul>
+                      <li>방대한 ICANN 가이드라인 요약 → 신청 체크리스트 제작</li>
+                      <li>제출 서류·문자열 적합성·정보 누락 가능성 사전 점검</li>
+                      <li>ICANN 프로그램 뉴스 모니터링 자동화</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="block">
+                <h4>사내 공모전 — 조직을 움직인 일 <span class="b b-ok">✅</span></h4>
+                <ul>
+                  <li>참가자 <b>56명</b> (목표 30명 대비 약 187%)</li>
+                  <li>TLD 아이디어 <b>95개</b> 접수</li>
+                </ul>
+                <p style="margin-top:10px; font-size:13px; color:var(--slate-400)">아이디어를 모으는 것으로 끝내지 않고, 실제 신청 검토로 이어지게 만드는 것이 목적이었습니다.</p>
+              </div>
+
+              <div class="block">
+                <h4>시행사·파트너 사업 운영 <span class="b b-ok">✅</span></h4>
+                <ul>
+                  <li>프로모션 <b>25개 TLD</b> 직접 계약·운영 — 판매가 설계, 검색 상위 노출·키워드 광고, 파트너 프로모션 조건 반영</li>
+                  <li>신규 도메인: <b>.mobile</b> 오픈 / 신규 gTLD 후보군 검토·준비</li>
+                  <li><b>해외 레지스트리 연동 전환</b> — 백엔드 마이그레이션 수행 (2025년 다수 TLD 전환·신규 TLD 도입)</li>
+                </ul>
+              </div>
+
+              <div class="block full">
+                <h4>마케팅까지 해 본 증거 — .MY 일반 등록 오픈 캠페인 <span class="b b-ok">✅</span></h4>
+                <div class="blocks" style="grid-template-columns:1.35fr 1fr; gap:20px 30px">
+                  <div class="block">
+                    <p>‘개인 브랜딩’을 강조한 카피로 <b>포트폴리오·브랜드·온라인 쇼핑몰</b> 키워드를 확장했습니다. 도메인을 “주소”가 아니라 “브랜드 자산”으로 말하는 방식이었습니다.</p>
+                  </div>
+                  <div class="block">
+                    <table class="table-mini">
+                      <tr><td>신규 등록</td><td>오픈 후 6개월간 <b>228건</b></td></tr>
+                      <tr><td>홍보 EMS</td><td>첫 주 유입 <b>266명</b> (활성 사용자 기준)</td></tr>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <div class="block full">
+                <div class="panel honest">
+                  <h4>정직하게 남긴 것 <span class="b b-todo">⬜ 미확인</span></h4>
+                  <ul>
+                    <li><b>신청 결과</b>: 신청·RSP 계약은 완료됐지만 심사와 이의제기 대응이 진행 중이라 결과를 예측하기 어렵습니다. 과거 이의제기 사례를 분석해 대응 시나리오를 준비하고 있습니다.</li>
+                    <li><b>프로모션 성과</b>: 25개 TLD를 계약·운영했지만 전년 동기 대비 등록·연장 증감 분석은 아직 미완료입니다. 다음 연도 의사결정에 그 비교가 먼저 필요하다는 것을 알고 준비 중입니다.</li>
+                    <li><b>Brand TLD</b>: 제안까지 갔지만 사업화로 이어지지 못했습니다. 착수 전에 내부 추진 가능성을 조기에 검토했어야 했다는 것이 배운 점이고, 이후 유사 업무에서는 그 단계를 먼저 밟습니다.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="block full">
+                <h4>영어 협업 — 이 프로젝트에서 꺼낼 사실만</h4>
+                <p>외국 고객사와 <b>영어로 업무 커뮤니케이션</b>(경력란 명시), 해외 시행사·레지스트리 정책·기술 변경 대응, ICANN 제출 서류의 번역 업체 선정·검수, 영국 어학연수 6개월(2023.03–08), TOEIC 975 · OPIc IH.</p>
+                <p style="margin-top:10px; font-size:13.5px; color:var(--slate-500)">회의를 리드할 만큼 유창하진 않습니다. 대신 <b>정책 문서를 읽고, 쟁점을 표로 정리해 영문으로 확인받는 방식</b>으로 일해 왔습니다. ICANN 서류와 시행사 정책 공지를 그렇게 다뤘고, 그 방식이면 언어가 완벽하지 않아도 합의는 됩니다.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section alt" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sec-num">04 — STRENGTHS</span>
+        <h2>강점은 셋, 근거는 프로젝트</h2>
+        <p>면접에서 바로 꺼낼 수 있게, 강점마다 실제 프로젝트의 숫자를 붙였습니다.</p>
+      </div>
+
+      <div class="strengths reveal">
+        <article class="strength">
+          <span class="idx">01</span>
+          <h3>예외·정책을 끝까지 설계하는 힘</h3>
+          <p>기능 목록을 쓰기 전에 “안 되는 경우”를 먼저 셉니다. 겹치는 예외의 우선순위까지 정해 두면, 고객이 이유를 모른 채 떠나는 일이 줄어듭니다.</p>
+          <p class="ev"><b>근거</b> · 파트너 연동 예외 11개 → 오류 접수 0건 · 부분 환불 기준 정책 · 미지원 TLD·에러 케이스 정의</p>
+        </article>
+
+        <article class="strength">
+          <span class="idx">02</span>
+          <h3>AI로 직접 만들어 검증하는 실행력</h3>
+          <p>기획서에서 멈추지 않습니다. 프로토타입을 먼저 만들어 확인하고, 반복 업무는 도구로 만들어 없앱니다. 무엇을 AI에 맡기고 무엇을 사람이 잡을지도 정합니다.</p>
+          <p class="ev"><b>근거</b> · 퍼널 지표 7개 사전 정의 · OpenAI로 출력 검증 후 개발 · Claude Code로 원가 스튜디오 제작</p>
+        </article>
+
+        <article class="strength">
+          <span class="idx">03</span>
+          <h3>해외·파트너와 합의를 만드는 힘</h3>
+          <p>같은 정책을 다르게 이해하는 것이 가장 어려운 지점입니다. 그래서 쟁점을 표로 정리해 영문으로 확인받는 방식을 씁니다. 언어가 완벽하지 않아도 합의는 됩니다.</p>
+          <p class="ev"><b>근거</b> · 신규 gTLD ICANN 신청 서류·번역 검수 · 글로벌 레지스트리 파트너 RSP 계약 · 해외 시행사 정책 대응 · TOEIC 975 / OPIc IH</p>
+        </article>
+      </div>
+
+      <div class="skill-grid reveal" style="margin-top:16px">
+        <article class="skill">
+          <div class="skill-top">
+            <span class="skill-ico" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v6H4z"/><path d="M4 14h10v6H4z"/><path d="M18 14h2v6h-2z"/></svg>
+            </span>
+            <h3>어드민·정산 설계</h3>
+          </div>
+          <ul>
+            <li>환불 <b>4단계 수동 → 버튼 1개</b>로 전환, 처리 근거·이력 추적까지 설계</li>
+            <li>정산표·등록현황·파트너 통계의 <b>반영 범위</b>를 화면 단위로 정의</li>
+            <li>고정식 가상계좌 <b>웹훅 입금 확인</b>과 취소·예외 처리 설계</li>
+          </ul>
+        </article>
+
+        <article class="skill">
+          <div class="skill-top">
+            <span class="skill-ico" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M12 18v3"/><path d="M3 12h3"/><path d="M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <h3>AI 서비스 · 프롬프팅</h3>
+          </div>
+          <ul>
+            <li>도메인 검색 특성(짧은 문자열·다국어·TLD 의미)을 반영한 <b>프롬프트 설계</b></li>
+            <li>가치 산정 <b>3단계 정책</b>, ±범위 UX, 상태별 분기 설계</li>
+            <li>AI 기획 리뷰로 정책·화면 누락 점검, 프로토타입으로 검증 속도 확보</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="spec-table reveal">
+        <div class="spec-row"><dt>학력</dt><dd><b>숙명여자대학교</b> 졸업 (2022.08) · 미림여자고등학교 졸업 (2018.02)</dd></div>
+        <div class="spec-row"><dt>교육</dt><dd>IT 서비스기획자 취업캠프 — 청년취업사관학교(SeSAC) × 러닝스푼즈 (2023.12–2024.03)<br>영국 어학연수 (2023.03–2023.08) · 콘텐츠 수출 마케팅 전문인력 양성 교육 1기 (2022.06–2022.10)</dd></div>
+        <div class="spec-row"><dt>자격</dt><dd><b>TOEIC 975</b> (2023.12) · <b>OPIc IH</b> (2024.12) · <b>SQLD</b> (2023.12)</dd></div>
+        <div class="spec-row"><dt>툴</dt><dd>Notion 4/5 · Figma 4/5 · Premiere Pro 4/5 · Excel · PowerPoint · Word · Photoshop·Illustrator 3/5</dd></div>
+        <div class="spec-row"><dt>그 외</dt><dd>AI 프로토타이핑 · Claude Code AX 핸즈온(사내 도구 직접 제작) · 프롬프트 설계</dd></div>
+      </div>
+      <p class="spec-note">자격증은 나열이 아니라 쓰임으로 말합니다. SQLD는 정산·통계 지표를 직접 조회해 검증하는 데, TOEIC 975·OPIc IH는 해외 시행사와 영어로 정책을 협의하는 데 씁니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ APPENDIX ============ -->
+  <section class="section" id="appendix">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sec-num">05 — APPENDIX</span>
+        <h2>기본기를 만든 캠프 프로젝트 3종</h2>
+        <p>2023.12–2024.03, 서비스 기획을 처음 배우며 했던 과제입니다. 최근 성과의 밀도를 흐리지 않도록 부록으로 접어 두었습니다.</p>
+      </div>
+
+      <div class="appendix reveal">
+        <details class="camp">
+          <summary>
+            <span class="camp-no">A1</span>
+            <div><div class="camp-t">데이팅 앱 ‘반, 하다’</div><div class="camp-txt">가설을 버릴 줄 아는 것이 기획의 시작</div></div>
+            <span class="camp-y">2024.01–03</span>
+          </summary>
+          <div class="camp-body">
+            <p><b>가설</b> “진지한 만남을 원해서 안 쓴다” → 설문으로 검증 → <b>가설 오류 확인</b> → 니즈 재정의 “신뢰할 수 있는 사람을 가볍게”</p>
+            <p>페르소나·벤치마킹(튤립·윌유·FAVV)·기능 설계(연애 시뮬레이션 매칭)까지 진행했습니다.</p>
+            <p class="insight"><b>인사이트</b> · 문제를 해결하면 사용 의향 55.6%. 첫 가설이 완전히 틀렸고, 거기서 니즈를 다시 정의했습니다.</p>
+          </div>
+        </details>
+
+        <details class="camp">
+          <summary>
+            <span class="camp-no">A2</span>
+            <div><div class="camp-t">분실물 앱 ‘LOCAT’</div><div class="camp-txt">정보가 없어서가 아니라, 어디서 잃었는지 몰라서 못 찾는다</div></div>
+            <span class="camp-y">2024.02–03</span>
+          </summary>
+          <div class="camp-body">
+            <p><b>문제</b> 분실물 안내 창구가 기관마다 흩어져 있음 → 시장 규모 조사: 2023년 서울교통공사 유실물 <b>14만 6,944건</b>, 전년 대비 약 15% 증가, 회수율 약 60%</p>
+            <p>분실자·습득자의 <b>실시간 위치 매칭</b>을 설계했습니다.</p>
+            <p class="insight"><b>인사이트</b> · 정보 접근성이 아니라 “위치 맥락”이 회수율을 가른다는 진단이 서비스 구조를 바꿨습니다.</p>
+          </div>
+        </details>
+
+        <details class="camp">
+          <summary>
+            <span class="camp-no">A3</span>
+            <div><div class="camp-t">올리브영 선물하기 큐레이션</div><div class="camp-txt">B2C에서 B2B 선물하기로 확장하는 사업 관점까지</div></div>
+            <span class="camp-y">2023.12–2024.01</span>
+          </summary>
+          <div class="camp-body">
+            <p><b>시장 분석</b> 모바일 주문금액 전년 대비 130% 증가 등 선물하기 시장 성장 확인</p>
+            <p>3사 벤치마킹(카카오·네이버·29cm 252개 큐레이션), 23세 페르소나, <b>상황 기반 큐레이션</b> 설계</p>
+            <p class="insight"><b>인사이트</b> · 소비자 기능 하나를 B2B 제안으로 확장해 보는 관점을 처음 연습했습니다.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEXT ============ -->
+  <section class="section alt" id="next">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sec-num">06 — NEXT</span>
+        <h2>다음에 하고 싶은 세 가지</h2>
+        <p>같은 직무지만, 더 큰 사용자와 더 복잡한 로직을 다루고 싶습니다.</p>
+      </div>
+
+      <div class="next-grid reveal">
+        <article class="next">
+          <span class="n">01</span>
+          <h3>복잡한 정책·정산·권한 로직이 있는 서비스의 어드민을 처음부터 다시 설계하기</h3>
+          <p><b>왜 나인가</b> — 환불·정산·통계·이력 추적을 한 번에 정의해 10분 걸리던 처리를 1분으로 줄여 본 경험이 있습니다.</p>
+        </article>
+        <article class="next">
+          <span class="n">02</span>
+          <h3>AI 기능을 ‘데모’가 아니라 ‘운영되는 기능’으로 만드는 일</h3>
+          <p><b>왜 나인가</b> — 가치 산정 정책 3단계, ±범위 UX, 퍼널 지표 7개를 오픈 전에 설계했고, Claude Code로 사내 도구를 직접 만들어 운영에 붙였습니다.</p>
+        </article>
+        <article class="next">
+          <span class="n">03</span>
+          <h3>해외 파트너·외국인 동료와의 협업에서 문서로 합의를 만드는 역할</h3>
+          <p><b>왜 나인가</b> — ICANN 신청 서류와 번역 검수, 해외 시행사 정책 대응을 영어 문서로 해 왔습니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ CONTACT ============ -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Contact</p>
+    <h2>“안 되는 경우”를 세는 일,<br><span>더 큰 서비스에서 하고 싶습니다.</span></h2>
+    <p class="contact-sub">포트폴리오나 프로젝트에 대해 더 궁금한 점이 있으면 편하게 연락 주세요. 문서로 정리해 답변드리겠습니다.</p>
+
+    <div class="contact-grid">
+      <div>
+        <a class="mail" href="mailto:dlatnsdms2@naver.com">
+          dlatnsdms2@naver.com
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </a>
+        <p class="contact-note">이 페이지의 모든 수치는 2026년 11월 기준, 노션에 기록된 업무·성과를 바탕으로 정리했습니다. ‘검증’은 실적, ‘목표’는 목표치, ‘미확인’은 아직 확인하지 못한 지표입니다.</p>
+        <button class="btn btn-outline btn-sm" type="button" data-print style="margin-top:18px">PDF로 저장 · 인쇄</button>
+      </div>
+
+      <nav class="links" aria-label="외부 링크">
+        <a href="https://www.linkedin.com/in/siyeon-hwang-416a62243/" target="_blank" rel="noopener noreferrer">LinkedIn <span>프로필 ↗</span></a>
+        <a href="https://bento.me/thinker" target="_blank" rel="noopener noreferrer">bento.me <span>링크 모음 ↗</span></a>
+        <a href="https://blog.naver.com/portion_life" target="_blank" rel="noopener noreferrer">블로그 <span>기록 ↗</span></a>
+        <a href="https://www.youtube.com/@sy_moment" target="_blank" rel="noopener noreferrer">YouTube <span>영상 ↗</span></a>
+      </nav>
+    </div>
+
+    <div class="contact-foot">
+      <span>© 2026 황시연 · Service Planner Portfolio</span>
+      <span class="legend-dark">
+        <span class="b b-ok">✅ 검증된 실적</span>
+        <span class="b b-goal">🎯 목표치</span>
+        <span class="b b-todo">⬜ 확인 전</span>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var doc = document;
+  var header = doc.getElementById('siteHeader');
+  var bar = doc.getElementById('progressBar');
+
+  /* scroll progress + header state */
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      var top = window.scrollY || doc.documentElement.scrollTop;
+      var h = doc.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (h > 0 ? Math.min(100, (top / h) * 100) : 0) + '%';
+      header.classList.toggle('is-scrolled', top > 8);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* active nav */
+  var navLinks = [].slice.call(doc.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function (a) { return doc.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var navObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id);
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function (s) { navObserver.observe(s); });
+
+    /* reveal */
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.04 });
+    [].slice.call(doc.querySelectorAll('.reveal')).forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    [].slice.call(doc.querySelectorAll('.reveal')).forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* expand / collapse all */
+  var all = doc.getElementById('toggleAll');
+  function syncToggleAll() {
+    var items = [].slice.call(doc.querySelectorAll('#projectList > details'));
+    var allOpen = items.every(function (d) { return d.open; });
+    if (all) {
+      all.textContent = allOpen ? '전체 접기' : '전체 펼치기';
+      all.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+    }
+  }
+  if (all) {
+    all.addEventListener('click', function () {
+      var items = [].slice.call(doc.querySelectorAll('#projectList > details'));
+      var open = !items.every(function (d) { return d.open; });
+      items.forEach(function (d) { d.open = open; });
+      syncToggleAll();
+    });
+    [].slice.call(doc.querySelectorAll('#projectList > details')).forEach(function (d) {
+      d.addEventListener('toggle', syncToggleAll);
+    });
+    syncToggleAll();
+  }
+
+  /* print: open every <details> while printing, then restore */
+  var printBtns = [].slice.call(doc.querySelectorAll('[data-print]'));
+  var opened = [];
+  function openForPrint() {
+    opened = [];
+    [].slice.call(doc.querySelectorAll('details')).forEach(function (d) {
+      if (!d.open) { opened.push(d); d.open = true; }
+    });
+  }
+  function restoreAfterPrint() {
+    opened.forEach(function (d) { d.open = false; });
+    opened = [];
+  }
+  window.addEventListener('beforeprint', openForPrint);
+  window.addEventListener('afterprint', restoreAfterPrint);
+  printBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      openForPrint();
+      window.print();
+    });
+  });
+})();
+</script>
+</body>
+</html>
